@@ -1,0 +1,22 @@
+# Django & Python
+*.py[cod]
+__pycache__/
+*/__pycache__/
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# SQLite db
+db.sqlite3
+db.sqlite3-journal
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
